@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória do 3DS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Jogo da Memória</h1>
+            <div class="game-info">
+                <div class="moves">Seus Movimentos: <span id="moves-count">0</span></div>
+                <div class="timer">Seu Tempo: <span id="timer">0</span>s</div>
+                <button id="reset-btn">Novo Jogo</button>
+            </div>
+        </header>
+
+        <div class="game-board" id="game-board">
+            <!-- As cartas serão geradas dinamicamente pelo JavaScript -->
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
